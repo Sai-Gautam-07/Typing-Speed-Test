@@ -1,1 +1,11 @@
-I have developed this typing speed tester using HTML, CSS and Javascript. The tester displays 40 words at a time according to the difficulty chosen by the user.
+# Typing Speed Test 
+A simple typing speed test web application built using HTML, CSS, and JavaScript. 
+## Features 
+* Real-time typing speed calculation
+*  Accuracy tracking
+* Timer functionality
+* Responsive design
+## Technologies Used
+* HTML
+* CSS
+* JavaScript
